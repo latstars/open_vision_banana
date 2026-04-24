@@ -1,0 +1,4 @@
+.codex
+logs/ 
+.env  
+.env.*
